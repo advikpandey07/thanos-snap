@@ -70,3 +70,7 @@ Please use it for fun, and follow the rules of your class or meeting.
 
 ## Credits and license
 Code: MIT, see [LICENSE](LICENSE). The files in `models/` and `vendor/` are from Google MediaPipe (Apache-2.0), see [THIRD_PARTY.md](THIRD_PARTY.md). This is a fan project, not connected with Marvel or Google.
+
+
+## Author
+**Advik Pandey**
