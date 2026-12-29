@@ -1,0 +1,15 @@
+<!doctype html>
+<meta charset="utf-8">
+<style>
+  body { width: 260px; margin: 0; padding: 14px; font: 14px system-ui, sans-serif; background: #17121f; color: #f3eefc; }
+  h1 { font-size: 16px; margin: 0 0 10px; }
+  button { width: 100%; margin: 4px 0; padding: 9px; border: 0; border-radius: 8px; background: #6b3fc2; color: #fff; cursor: pointer; font: inherit; }
+  label { display: flex; gap: 8px; align-items: center; margin-bottom: 8px; }
+  #status { margin: 8px 0 0; font-size: 12px; color: #c9bce6; line-height: 1.5; }
+</style>
+<h1>🫰 Thanos Snap</h1>
+<label><input type="checkbox" id="enabled"> Effect on</label>
+<label><input type="checkbox" id="finger"> Finger snap (off = keyboard and button only)</label>
+<button id="snap">Snap now (Alt+Shift+S)</button>
+<div id="status">Checking...</div>
+<script src="popup.js"></script>
